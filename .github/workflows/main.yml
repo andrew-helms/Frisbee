@@ -39,8 +39,8 @@ jobs:
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         with:
-          allowDirtyBuild: true
-          customImage: 'helmsandrew3/unityci-blender:6000.3.10f1-windows-mono-3'
+          # allowDirtyBuild: true
+          # customImage: 'helmsandrew3/unityci-blender:6000.3.10f1-windows-mono-3'
           targetPlatform: StandaloneWindows64
 
       # Output
